@@ -925,5 +925,202 @@ const MODULOS_N3 = [
         { titulo: "Collages de fotos con Canva, Instagram y TikTok", archivo: "modulo13-collages-canva-instagram-tiktok.pdf", peso: "0.2 MB" }
       ]
     }
+  },
+  {
+    num: "xiv",
+    titulo: "Tu cuenta de Google: la puerta principal",
+    desc: "Entiende por qué la cuenta de Google abre casi todo en el celular y deja al día tu teléfono y tu correo de recuperación.",
+    temas: ["Cuenta de Google", "Llave de repuesto", "Recuperación", "Estafas"],
+    esNuevo: true,
+    contenido: {
+      resumen: "La cuenta de Google es la puerta principal del celular: con ella entras a Gmail, a la Play Store para bajar apps, a tus fotos y archivos, y a tus contactos. Casi siempre Instagram, TikTok y Facebook también se recuperan con ese mismo Gmail, así que si pierdes la cuenta, puedes perder todo lo demás. En esta clase vimos las tres formas de quedarse afuera y cómo dejar lista la llave de repuesto: un teléfono y un correo de recuperación al día.",
+      conceptosTitulo: "Una sola llave abre casi todo",
+      conceptos: [
+        "<strong>Gmail</strong>: tu correo y los avisos de los bancos y las redes.",
+        "<strong>Play Store</strong>: bajar y actualizar las apps del celular.",
+        "<strong>Fotos y Drive</strong>: tus fotos, el catálogo y los archivos del negocio.",
+        "<strong>Contactos</strong>: los números de tus clientes guardados en la cuenta.",
+        "<strong>Las tres formas de quedarse afuera</strong>: se te olvidó la contraseña, te robaron o cambiaste el celular, o alguien te engañó. En los tres casos lo que te salva es lo mismo: tener la llave de repuesto al día.",
+        "<strong>Las dos llaves de repuesto</strong>: un teléfono que reciba SMS y sea solo tuyo, y un correo distinto al de la cuenta que revises seguido.",
+        "<strong>La regla de oro</strong>: la llave de repuesto se deja antes de perder la llave. Con la cuenta ya perdida no se pueden agregar datos de recuperación, y si los cambias pueden tardar hasta 7 días en funcionar."
+      ],
+      actividades: [
+        {
+          titulo: "Entrar a tu cuenta",
+          pasos: [
+            "Desde el celular, abre <strong>Ajustes</strong> y toca <strong>Google</strong>.",
+            "Toca tu foto de perfil y luego <strong>Administrar tu Cuenta de Google</strong>.",
+            "Arriba, toca <strong>Seguridad y acceso</strong> (o <strong>Seguridad</strong>).",
+            "Si Google te pide confirmar que eres tú, toca <strong>Continuar</strong> y usa tu huella, tu PIN o tu patrón. Si pide la contraseña, respeta mayúsculas y minúsculas."
+          ]
+        },
+        {
+          titulo: "Revisar el teléfono de recuperación",
+          aviso: "Google puede usar el número anterior hasta 7 días. Si no llega el SMS, revisa la señal y espera un minuto.",
+          pasos: [
+            "Baja hasta <strong>Cómo acceder a Google</strong> y toca <strong>Teléfono de recuperación</strong>.",
+            "Revisa si el número que aparece es el que usas hoy. Si está viejo o vacío, toca <strong>Editar</strong> o <strong>Agregar</strong>.",
+            "Elige el país <strong>Venezuela (+58)</strong>, escribe tu número <strong>sin el 0 inicial</strong> y toca <strong>Siguiente</strong>.",
+            "Toca <strong>Obtener código</strong>, copia los 6 dígitos del SMS y toca <strong>Verificar</strong>."
+          ]
+        },
+        {
+          titulo: "Revisar el correo de recuperación",
+          aviso: "¿Solo tienes un correo? Anótalo y crea otro más adelante.",
+          pasos: [
+            "En <strong>Cómo acceder a Google</strong>, toca <strong>Correo de recuperación</strong>.",
+            "Confirma que sea otro correo activo que de verdad abras.",
+            "Si falta o está viejo, escríbelo completo y toca <strong>Siguiente</strong>.",
+            "Busca el código de 6 dígitos en ese correo y verifícalo."
+          ]
+        },
+        {
+          titulo: "Pasar la Verificación de seguridad",
+          pasos: [
+            "Arriba en <strong>Seguridad y acceso</strong>, toca el escudo de <strong>Verificación de seguridad</strong>.",
+            "Si la recuperación está en verde, tu teléfono y tu correo están confirmados.",
+            "Mira <strong>Tus dispositivos</strong>: ahí ves dónde tienes la cuenta abierta. Si hay un equipo viejo o extraño, tócalo y toca <strong>Salir</strong>.",
+            "La verificación en dos pasos es opcional, pero conviene activarla: es el segundo candado del <strong>módulo x</strong>."
+          ]
+        },
+        {
+          titulo: "Simulacro de recuperación (sin cambiar tu clave)",
+          aviso: "Solo llegamos hasta ver el código. Nadie cambia su contraseña hoy.",
+          pasos: [
+            "Abre <strong>Chrome</strong> y escribe <strong>g.co/recover</strong>.",
+            "Escribe tu correo de Gmail y toca <strong>Siguiente</strong>.",
+            "Toca <strong>Probar otro método</strong> o <strong>¿Olvidaste la contraseña?</strong> y avanza hasta elegir el envío del código a tu respaldo.",
+            "Apenas veas el SMS o el correo, cierra la pestaña sin cambiar nada. Así comprobaste que tu llave de repuesto sí responde."
+          ]
+        }
+      ],
+      claves: [
+        "La cuenta de Google es la puerta principal: si la pierdes, puedes perder tus fotos, tus contactos y el acceso a tus redes.",
+        "Deja el teléfono y el correo de recuperación al día, y lleva siempre el teléfono contigo.",
+        "El código de verificación es la llave: <strong>nunca</strong> se lo des a nadie, ni aunque diga ser de Google, del banco o un familiar.",
+        "Google no atiende por teléfono ni trabaja con «expertos» que prometen recuperar cuentas.",
+        "Tu contraseña es solo tuya. Si necesitas ayuda, pídesela a alguien de confianza que esté a tu lado, con el celular en tus manos."
+      ],
+      problemas: [
+        { si: "Sale el número viejo de recuperación", haz: "Los cambios pueden tardar hasta 7 días en funcionar. Pon el número nuevo como respaldo y espera." },
+        { si: "Google dice «No pudimos verificar que la cuenta es tuya»", haz: "Inténtalo de nuevo desde tu casa o tu trabajo, desde el equipo de siempre, y no te saltes preguntas." },
+        { si: "No llega el SMS con el código", haz: "Revisa la señal móvil y espera un minuto. Si sigue sin llegar, mira la carpeta de spam del correo de recuperación." },
+        { si: "Me piden un código «por error»", haz: "Es una estafa. No lo compartas, aunque el mensaje diga que es urgente o que es de Google." },
+        { si: "Se te olvidó la contraseña y no tienes respaldo", haz: "No cierres nada y pide ayuda. Con la cuenta ya perdida no se pueden agregar datos de recuperación." }
+      ],
+      dato: "Con la misma cuenta de Google también entras a YouTube, a Maps y a los contactos del celular. Por eso una contraseña fuerte y una llave de repuesto al día protegen mucho más que una sola red social.",
+      laminas: [
+        { titulo: "Su cuenta de Google · Teoría", archivo: "modulo14-teoria-cuenta-de-google.pdf", peso: "0.2 MB" },
+        { titulo: "Poner al día tu llave de repuesto · Práctica", archivo: "modulo14-practica-cuenta-de-google.pdf", peso: "0.2 MB" }
+      ]
+    }
+  },
+  {
+    num: "xv",
+    titulo: "Bitwarden: la caja fuerte de tus contraseñas",
+    desc: "Deja de repetir claves y de anotarlas en la cartera: guarda todas tus contraseñas en una caja fuerte que solo tú abres.",
+    temas: ["Contraseñas", "Bitwarden", "Frase maestra", "Autocompletar"],
+    esNuevo: true,
+    contenido: {
+      resumen: "Repetir la misma contraseña en todas tus cuentas o anotarlas en la cartera es riesgoso: si alguien descubre una, entra a todas, y si pierdes la cartera o el celular, se lleva tus llaves sin esfuerzo. Bitwarden es un gestor de contraseñas: una caja fuerte donde guardas todas tus claves y que se abre con una sola, la contraseña maestra. En esta clase vimos cómo funciona su plan gratuito, cómo crear una frase maestra fácil de recordar y cómo deja que la app invente y rellene tus contraseñas por ti.",
+      conceptosTitulo: "Lo que hay que saber",
+      conceptos: [
+        "<strong>Dos hábitos riesgosos</strong>: usar la misma contraseña en todo (si descubren una, entran a todas) y anotarlas en la cartera o en Notas (si pierdes el celular, se van todas).",
+        "<strong>Qué es Bitwarden</strong>: una caja fuerte que guarda los usuarios y contraseñas de Instagram, TikTok, Canva, tus bancos y tu negocio en un solo lugar cifrado.",
+        "<strong>Una sola llave abre todo</strong>: solo memorizas tu contraseña maestra; la caja fuerte recuerda las demás por ti. Lo que guardas en el celular aparece también en una computadora o en un teléfono nuevo.",
+        "<strong>Por qué Bitwarden</strong>: es gratis y sin límites, se cifra en tu propio celular (ni Bitwarden puede leer tus claves), está en español y funciona en Android, iPhone y navegadores.",
+        "<strong>La regla más importante</strong>: si pierdes la contraseña maestra, <strong>nadie la puede recuperar</strong>. No hay botón de «¿Olvidaste la contraseña?». Lo bueno: como nadie tiene copia, nadie puede abrir tu caja fuerte sin ti.",
+        "<strong>La frase maestra</strong>: mínimo 12 caracteres. El truco es una frase de 4 palabras comunes sin relación entre sí, más un número; por ejemplo <code>arepa-avila-martes-48</code>. Es fácil de recordar y muy difícil de adivinar.",
+        "<strong>El generador</strong>: Bitwarden inventa una contraseña distinta y larga para cada cuenta, y la guarda en el mismo paso.",
+        "<strong>Autocompletar</strong>: en la app o la página, arriba del teclado aparece un botón de Bitwarden; lo tocas, confirmas con tu huella o PIN y rellena todo. Y solo la ofrece en la página real, no en un enlace falso que imite a tu banco."
+      ],
+      actividades: [
+        {
+          titulo: "Instalar la app",
+          aviso: "Descarga <strong>Bitwarden Password Manager</strong> (el escudo azul de Bitwarden Inc.), no <em>Bitwarden Authenticator</em>.",
+          pasos: [
+            "Abre <strong>Play Store</strong> (en iPhone, <strong>App Store</strong>).",
+            "Busca <strong>Bitwarden Password Manager</strong> y revisa que diga <strong>Bitwarden Inc.</strong> con el escudo azul.",
+            "Toca <strong>Instalar</strong> y espera a que aparezca <strong>Abrir</strong>."
+          ]
+        },
+        {
+          titulo: "Crear tu cuenta y verificar el correo",
+          aviso: "Si no aparece en Recibidos, revisa la carpeta de Spam.",
+          pasos: [
+            "Toca <strong>Crear cuenta</strong>.",
+            "Escribe tu correo de Gmail y deja <em>bitwarden.com</em>. Toca <strong>Continuar</strong>.",
+            "Abre tu Gmail, busca el correo de Bitwarden y toca <strong>Verificar correo electrónico</strong>."
+          ]
+        },
+        {
+          titulo: "Configurar tu frase maestra",
+          aviso: "<strong>Nunca</strong> escribas tu contraseña real dentro del campo de pista.",
+          pasos: [
+            "Escribe la frase de 4 palabras que preparaste en papel (mínimo 12 caracteres).",
+            "Toca el ícono del <strong>ojo</strong> para revisarla letra por letra.",
+            "Confírmala y agrega una <strong>pista corta</strong> que solo tú entiendas, sin revelar ninguna palabra.",
+            "Toca <strong>Crear cuenta</strong> para abrir tu bóveda.",
+            "Anota la frase en una hoja y guárdala en un lugar seguro de tu casa, nunca en la cartera ni en fotos del celular."
+          ]
+        },
+        {
+          titulo: "Activar huella o PIN",
+          aviso: "Esto sirve solo en este celular. En un equipo nuevo siempre necesitarás tu frase maestra.",
+          pasos: [
+            "Entra a <strong>Ajustes</strong> y luego a <strong>Seguridad de la cuenta</strong>.",
+            "Elige <strong>Desbloquear con biometría</strong> (huella o rostro) o <strong>Desbloquear con código PIN</strong>."
+          ]
+        },
+        {
+          titulo: "Guardar tus primeras claves",
+          aviso: "Generar una contraseña en Bitwarden no la cambia sola en Instagram: hay que actualizarla en los dos sitios.",
+          pasos: [
+            "Ve a <strong>Mi bóveda</strong> y toca el botón azul <strong>+</strong>.",
+            "Elige <strong>Inicio de sesión</strong>.",
+            "Para tu correo: escribe <em>Gmail</em>, tu correo y tu contraseña actual. En <strong>Sitio web (URI)</strong> escribe <strong>google.com</strong> y toca <strong>Guardar</strong>.",
+            "Para una red: toca <strong>+</strong> otra vez, escribe <em>Instagram</em> y tu usuario, y en el <strong>Generador</strong> (↻) toca las flechas y elige <strong>Seleccionar</strong>.",
+            "Copia esa clave en Bitwarden, abre Instagram, ve a <strong>Cambiar contraseña</strong> y pégala también allí. Si prefieres, hoy guarda primero tu clave actual."
+          ]
+        },
+        {
+          titulo: "Activar el autocompletado",
+          pasos: [
+            "En Bitwarden, entra a <strong>Ajustes</strong> y toca <strong>Autocompletar</strong>.",
+            "Toca <strong>Servicios</strong> y activa el botón: se abre la configuración de Android.",
+            "Elige <strong>Bitwarden</strong> y confirma.",
+            "En Android, activa también <strong>Autocompletar en línea</strong> para verlo sobre el teclado. En iPhone: <strong>Ajustes → Contraseñas → Autorrellenar → Bitwarden</strong>."
+          ]
+        },
+        {
+          titulo: "Probar autocompletar",
+          pasos: [
+            "Cierra sesión en una app o abre <strong>Chrome en incógnito</strong>.",
+            "Toca la casilla de usuario o contraseña.",
+            "Toca el aviso de <strong>Bitwarden</strong> sobre el teclado, confirma con tu huella o PIN y mira cómo se llena solo."
+          ]
+        }
+      ],
+      claves: [
+        "Solo memorizas una: tu <strong>frase maestra</strong>. La caja fuerte recuerda todas las demás.",
+        "Si pierdes la frase maestra, <strong>nadie la puede recuperar</strong>: escríbela en papel y guárdala en casa, nunca en la cartera ni en fotos.",
+        "Una frase de 4 palabras sin relación y un número es más segura y más fácil de recordar que <code>X9$kL2#p</code>.",
+        "No uses la contraseña de tu Gmail, tu cédula ni tu fecha de nacimiento como frase maestra.",
+        "Cada cuenta con su propia contraseña: si una página sufre un robo, las demás siguen seguras.",
+        "Bitwarden solo rellena tus claves en la página real: si abres un enlace falso, no las ofrece."
+      ],
+      problemas: [
+        { si: "No aparece el aviso de Bitwarden sobre el teclado", haz: "Algunas apps no muestran el botón automático. Abre Bitwarden, busca la cuenta y toca <strong>Copiar</strong> la clave." },
+        { si: "El autocompletado no llena nada", haz: "Revisa que el inicio de sesión tenga escrito el <strong>Sitio web (URI)</strong>, por ejemplo instagram.com." },
+        { si: "Bitwarden pide desbloquear antes de llenar", haz: "Es normal: confirma con tu huella o tu PIN. La bóveda se tranca sola cuando bloqueas el celular." },
+        { si: "Cambiaste de celular", haz: "Instala Bitwarden en el teléfono nuevo, entra con tu correo y tu frase maestra, y recuperas todas tus contraseñas." },
+        { si: "Olvidaste tu frase maestra", haz: "Si no tienes la sesión abierta en otro equipo, no se puede recuperar. Por eso se escribe en papel y se guarda en casa." }
+      ],
+      dato: "Bitwarden es la caja fuerte donde guardas todas tus llaves y tu cuenta de Google es la puerta principal de la casa. Con la puerta asegurada y la caja fuerte lista, dejas de depender de la memoria.",
+      laminas: [
+        { titulo: "Bitwarden · Teoría", archivo: "modulo15-teoria-bitwarden.pdf", peso: "0.3 MB" },
+        { titulo: "Instalar Bitwarden y guardar tus claves · Práctica", archivo: "modulo15-practica-bitwarden.pdf", peso: "0.3 MB" }
+      ]
+    }
   }
 ];
