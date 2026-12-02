@@ -931,7 +931,7 @@ const MODULOS_N3 = [
     titulo: "Tu cuenta de Google: la puerta principal",
     desc: "Entiende por qué la cuenta de Google abre casi todo en el celular y deja al día tu teléfono y tu correo de recuperación.",
     temas: ["Cuenta de Google", "Llave de repuesto", "Recuperación", "Estafas"],
-    esNuevo: true,
+    esNuevo: false,
     contenido: {
       resumen: "La cuenta de Google es la puerta principal del celular: con ella entras a Gmail, a la Play Store para bajar apps, a tus fotos y archivos, y a tus contactos. Casi siempre Instagram, TikTok y Facebook también se recuperan con ese mismo Gmail, así que si pierdes la cuenta, puedes perder todo lo demás. En esta clase vimos las tres formas de quedarse afuera y cómo dejar lista la llave de repuesto: un teléfono y un correo de recuperación al día.",
       conceptosTitulo: "Una sola llave abre casi todo",
@@ -1020,7 +1020,7 @@ const MODULOS_N3 = [
     titulo: "Bitwarden: la caja fuerte de tus contraseñas",
     desc: "Deja de repetir claves y de anotarlas en la cartera: guarda todas tus contraseñas en una caja fuerte que solo tú abres.",
     temas: ["Contraseñas", "Bitwarden", "Frase maestra", "Autocompletar"],
-    esNuevo: true,
+    esNuevo: false,
     contenido: {
       resumen: "Repetir la misma contraseña en todas tus cuentas o anotarlas en la cartera es riesgoso: si alguien descubre una, entra a todas, y si pierdes la cartera o el celular, se lleva tus llaves sin esfuerzo. Bitwarden es un gestor de contraseñas: una caja fuerte donde guardas todas tus claves y que se abre con una sola, la contraseña maestra. En esta clase vimos cómo funciona su plan gratuito, cómo crear una frase maestra fácil de recordar y cómo deja que la app invente y rellene tus contraseñas por ti.",
       conceptosTitulo: "Lo que hay que saber",
