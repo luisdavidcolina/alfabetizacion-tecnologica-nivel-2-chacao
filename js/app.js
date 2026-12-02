@@ -25,11 +25,9 @@ document.addEventListener('DOMContentLoaded', () => {
   applyFontScale();
   applyContrast();
   setupNav();
-  const fromHash = sectionFromHash();
-  const savedSection = localStorage.getItem('alfabet-section');
-  const initial = fromHash || (savedSection && document.getElementById(`section-${savedSection}`) ? savedSection : null);
-  if (initial) goToSection(initial, { push: false, scroll: false });
-  history.replaceState({ section: initial || 'inicio' }, '', urlForSection(initial || 'inicio'));
+  const initial = sectionFromHash() || 'inicio';
+  goToSection(initial, { push: false, scroll: false });
+  history.replaceState({ section: initial }, '', urlForSection(initial));
   window.addEventListener('popstate', e => {
     const name = (e.state && e.state.section) || sectionFromHash() || 'inicio';
     goToSection(name, { push: false });
@@ -126,7 +124,6 @@ function goToSection(name, opts = {}) {
   });
   if (opts.scroll !== false) window.scrollTo({ top: 0, behavior: 'smooth' });
   document.getElementById('nav').classList.remove('open');
-  localStorage.setItem('alfabet-section', name);
   if (name !== 'videos') stopVideos();
 }
 
